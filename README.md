@@ -33,7 +33,7 @@ Plain HTML, CSS and JavaScript, no build step.
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. Opened this way you get the example trip, editing, presenting and PDF export, saved in your browser. Creating itineraries needs Claude, and live prices need Expedia, so those only work in the [Claude version](https://claude.ai/artifact/1oYxosGufTU9E1Bcc9UWbf).
+Then open http://localhost:8000. Opened this way you get the example trip, editing, presenting and PDF export, saved in your browser. Creating itineraries needs Claude, and live prices need Expedia: the form's button opens the [Claude version](https://claude.ai/artifact/1oYxosGufTU9E1Bcc9UWbf) with everything already filled in.
 
 ## Files
 
