@@ -1,3 +1,5 @@
+<img src="icon-512.png" width="120" alt="Issue One icon">
+
 # Issue One
 
 Every trip is an issue. Issue One turns travel plans into a magazine a client can flip through: a cover, a route map, days with attractions and tours, places to stay and eat, a live budget slide and an A4 PDF.
@@ -17,6 +19,7 @@ Every trip is an issue. Issue One turns travel plans into a magazine a client ca
 ## The identity
 
 - The mark is a barcode whose tallest bar is the figure 1.
+- The app icon turns that barcode into a globe, with the 1 rising out of it.
 - Each trip gets an issue number and its own barcode: one bar for each day, tall bars for the days you move.
 - Colours: vermilion `#EF4A23`, ink `#15201D`, white. Headlines in Barlow Condensed.
 
