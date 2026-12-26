@@ -10,6 +10,7 @@ Every trip is an issue. Issue One turns travel plans into a magazine a client ca
 ## What it does
 
 - **Creates itineraries** from one or several places, dates and a budget, ordered by direct flights
+- **Learns from each trip**: a library of places and general facts that later trips use again, after you approve them
 - **Reads trip PDFs** and lays them out without adding facts that are not in them
 - **Swaps** hotels, attractions, tours and restaurants in front of the client
 - **Budget slide** with sliders and scenarios, in 12 currencies
@@ -35,12 +36,21 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. Opened this way you get the example trip, editing, presenting and PDF export, saved in your browser. Creating itineraries needs Claude, and live prices need Expedia: the form's button opens the [Claude version](https://claude.ai/artifact/1oYxosGufTU9E1Bcc9UWbf) with everything already filled in.
 
+## The library
+
+After a trip, **Review** lists what it taught: places, tours, food, hotels, fares and general facts, each with its source and dates. What you approve goes to the library.
+
+- A new trip gets only the notes for its destinations. Lasting facts are used again, prices and opening hours are checked again, and seasonal notes count only for their month.
+- Client names, dates, travellers, budgets, wishes and uploaded files are never copied. Notes typed by hand pass a check for client details, which can miss something, so read them before saving.
+- In Claude each person has a private library. Opened anywhere else, it stays in that browser, and the two do not sync.
+
 ## Files
 
 | Path | What is in it |
 | --- | --- |
 | `js/core.js` | trip data, dates, photo matching, PDF reading |
 | `js/planner.js` | itinerary creation and budget |
+| `js/knowledge.js` | the library: review, search, freshness, privacy check |
 | `js/prices.js` | currencies, today's prices, scenarios |
 | `js/render.js` | web and A4 layouts |
 | `js/brand.js` | mark, issue number, barcode |
